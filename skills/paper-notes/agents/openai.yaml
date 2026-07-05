@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Notes"
+  short_description: "Read papers, write notes, attach to Zotero"
+  default_prompt: "Use $paper-notes to read this paper, create a complete Markdown literature note, and attach it to the matching Zotero item."
